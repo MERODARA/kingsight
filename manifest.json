@@ -1,0 +1,16 @@
+{
+    "name": "Киносайт",
+    "short_name": "Кинсайт",
+    "description": "Лучшие фильмы, топ-250 и актёры",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#22201e",
+    "theme_color": "#FC9A40",
+    "icons": [
+        {
+            "src": "img/Untitled.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml"
+        }
+    ]
+}

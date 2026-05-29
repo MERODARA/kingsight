@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинoсайт</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <meta name="description" content="Кинсайт — лучшие фильмы, топ-250, актёры и рейтинги">
+<meta name="keywords" content="кино, фильмы, актёры, топ, рейтинг">
+<meta name="author" content="Дарья Мерошниченко">
+<meta name="theme-color" content="#22201e">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+                <a class="header__logo" href="#">
+                    <img src="img/Untitled.svg" alt="Киносайт">
+                </a>
+                <nav class="header__menu">
+                    <img class="header__menu-burger" src="img/menu 1.svg" alt="burger-menu">
+                    <ul class="header__menu-list">
+                        <li class="header__menu-item">
+                            <a class="header__menu-link" href="#">Фильмы</a>
+                        </li>
+                        <li class="header__menu-item">
+                            <a class="header__menu-link" href="top250.html">ТОП-250</a>
+                        </li>
+                        <li class="header__menu-item">
+                            <a class="header__menu-link" href="#">О платформе</a>
+                        </li>
+                    </ul>
+                </nav>
+                <a class="header__cta" href="#">Подписаться</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">
+                    <span>Лучшее</span><br>
+                    <span class="hero__title-main">КИНО</span><br>
+                    <span>здесь</span>
+                </h1>
+                <a class="hero__cta" href="#">Подписаться</a>
+            </div>
+        </section>
+
+        <section class="films">
+            <div class="container">
+                <h2 class="films__title title">Наши фильмы</h2>
+                <div class="films__cards"></div>
+                <div class="pagination" id="pagination"></div>
+            </div>
+        </section>
+
+        <section class="subscribe">
+            <div class="container">
+                <h3 class="subscribe__title title">Подписаться на рассылку</h3>
+                <div class="subscribe__wrapper">
+                    <p class="subscribe__text">Хочешь получать новости о новинках первым?</p>
+                    <form class="subscribe__form">
+                        <input class="subscribe__form-input" placeholder="Имя" type="text">
+                        <input class="subscribe__form-input" placeholder="Электронная почта" type="email">
+                        <button class="subscribe__form-btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper-top">
+                <a class="footer__logo" href="#">
+                    <img src="img/Untitled.svg" alt="footer-logo">
+                </a>
+                <nav class="footer__menu">
+                    <ul class="footer__menu-list">
+                        <li class="footer__menu-item">
+                            <a class="footer__menu-link" href="#">Список фильмов</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a class="footer__menu-link" href="top250.html">ТОП-250</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a class="footer__menu-link" href="#">О платформе</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="footer__contacts">
+                    <a class="footer__contacts-item" href="mailto:Kino@Kino.ru">Kino@Kino.ru</a>
+                    <a class="footer__contacts-item" href="tel:+78888888888">8-888-888-55-55</a>
+                    <a class="footer__contacts-item contacts-img" href="#">
+                        <img src="img/image 5.svg" alt="vk">
+                    </a>
+                </div>
+            </div>
+            <div class="footer__wrapper-bottom">
+                <a class="footer__polit" href="#">Политика конфиденциальности</a>
+                <p class="footer__copyright">© 2017-2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

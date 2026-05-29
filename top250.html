@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТОП-250 фильмов | Кинсайт</title>
+    <link rel="stylesheet" href="css/top250.css">
+    <meta name="description" content="Кинсайт — лучшие фильмы, топ-250, актёры и рейтинги">
+<meta name="keywords" content="кино, фильмы, актёры, топ, рейтинг">
+<meta name="author" content="Дарья Мерошниченко">
+<meta name="theme-color" content="#22201e">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="img/Untitled.svg" alt="Киносайт">
+                    <div>
+                        <div class="logo-text">Кино<span>сайт</span></div>
+                        <div class="logo-subtitle">мир кино</div>
+                    </div>
+                </a>
+                <button class="burger-btn" id="burgerBtn">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="top250.html" class="nav-link active">ТОП-250</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero">
+                <h1>🏆 ТОП-250 лучших фильмов</h1>
+                <p>Рейтинг составлен на основе оценок зрителей</p>
+            </div>
+
+            <div class="top250-section">
+                <h2 class="section-title">Лучшие фильмы</h2>
+                <div class="top250-grid" id="moviesGrid">
+                    <div class="loader"><div class="loader-spinner"></div><p>Загрузка фильмов...</p></div>
+                </div>
+                <div class="pagination" id="pagination"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/top250.js"></script>
+</body>
+</html>
